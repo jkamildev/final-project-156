@@ -1,0 +1,104 @@
+   .programmes-page {
+            padding-bottom: 56px;
+            background: #f2f6fb;
+        }
+
+        .programmes-hero {
+            padding: 48px 0;
+            background: #142b58;
+            color: #fff;
+        }
+
+        .programmes-hero h1 {
+            margin: 0 0 8px;
+            color: #fff;
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        .programmes-hero p {
+            margin: 0 0 16px;
+            color: #dbe7fa;
+        }
+
+        .programmes-hero a {
+            color: #fff;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        .programme-jump {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 24px 0;
+        }
+
+        .programme-jump a {
+            padding: 8px 12px;
+            border: 1px solid #d3e0f1;
+            border-radius: 6px;
+            background: #fff;
+            color: #244b96;
+        }
+
+        .programme-section {
+            margin-top: 32px;
+            scroll-margin-top: 24px;
+        }
+
+        .programme-section h2 {
+            margin: 0 0 14px;
+            color: #142b58;
+        }
+
+        .programme-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .programme-card {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            border: 1px solid #dce5f2;
+            border-left: 4px solid #3262b1;
+            border-radius: 10px;
+            background: #fff;
+        }
+
+        .programme-card h3 {
+            margin: 0 0 8px;
+            color: #142b58;
+            line-height: 1.35;
+        }
+
+        .programme-card p {
+            margin: 0 0 12px;
+            color: #52637c;
+            line-height: 1.55;
+        }
+
+        .programme-card .programme-duration {
+            color: #244b96;
+            font-weight: 700;
+        }
+
+        .programme-card a {
+            align-self: flex-start;
+            margin-top: auto;
+            color: #244b96;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        .navigation a[aria-current="page"] {
+            background: #244b96;
+            color: #fff;
+        }
+
+        @media (max-width: 640px) {
+            .programme-grid {
+                grid-template-columns: 1fr;
+            }
+        }
